@@ -14,55 +14,57 @@ buttons:
     filter: "integrations"
   - name: Quality
     filter: "quality"
-  - name: CRM / ERP
-    filter: "crm-erp"
+  - name: CRM
+    filter: "crm"
+  - name: ERP
+    filter: "erp"
 
 # Ordered from newest to oldest
 projects:
   - name: 99 Royale
-    role: Frontend and backend developer
+    role: Frontend and Backend Developer
     timeline: "2021 - Present"
-    summary: Multiplayer slot game. Frontend built from reusable JavaScript components.
-    tags: ["games", "javascript"]
+    summary: I worked on both the backend and the frontend of several of the 99 Royale slot games, both built in JavaScript. The highlight of this project for me was the frontend, where I helped develop reusable JavaScript components in coordination with other roles in the team, such as animators, designers and technical artists.
+    tags: ["games", "javascript", "nodejs"]
 
   - name: Slot game backends
     role: Backend Developer
     timeline: "2021 - Present"
-    summary: Node.js backends for slot games and integrations with third-party game platform APIs.
-    tags: ["games", "integrations", "nodejs"]
+    summary: I have developed Node.js backends for around 10 slot games. Alongside development and testing, these projects include running outcome simulations to validate each game's RTP (return to player).
+    tags: ["games", "nodejs"]
 
   - name: Third-party API integrations
-    role: Backend Developer/Task Manager
+    role: Backend Developer/Task Management
     timeline: "2021 - Present"
-    summary: REST API development with Express and team task management.
+    summary: "I have developed integrations with around a dozen operators so they could launch our games from their platforms, building and testing REST APIs with Express. I was also in charge of coordinating the integrations: organising and prioritising tasks, tracking progress, reporting status to the client and running joint testing with their team."
     tags: ["integrations", "nodejs"]
 
   - name: Zendesk omnichannel integrations on AWS
     role: Full Stack Developer
     timeline: "2018 - 2021"
-    summary: Serverless Node.js APIs (API Gateway, SQS, Lambda) connecting Zendesk with RingCentral, Mindsay, WhatsApp, Twilio SMS and external APIs.
+    summary: "I worked on projects integrating customer service tools (Zendesk) with external telephony and messaging services (RingCentral, Mindsay, WhatsApp and Twilio SMS) to log and track tickets. These integrations were built as serverless Node.js APIs (API Gateway, SQS, Lambda)."
     tags: ["integrations", "aws", "nodejs"]
 
   - name: Zendesk apps (ZAF)
     role: Full Stack Developer
     timeline: "2018 - 2021"
-    summary: Custom Zendesk apps built with the Zendesk App Framework and Bootstrap, plus integrations with CRM and ERP systems.
-    tags: ["integrations", "crm-erp", "javascript"]
+    summary: Custom apps built with the Zendesk App Framework and Bootstrap, embedded in the frontend of the customer service tool. These apps pulled information from external systems such as CRMs and ERPs. I built them for companies across a range of sectors, such as automotive, travel agencies and supermarket chains.
+    tags: ["integrations", "crm", "erp", "javascript"]
 
   - name: QA
     role: QA Manager
     timeline: "2017 - 2021"
-    summary: SonarCloud quality profiles, pull request reviews, unit testing with Jest and PHPUnit, Cucumber UATs and clean code mentoring.
-    tags: ["quality"]
+    summary: "I was part of the company's QA team, creating quality profiles in SonarQube. I promoted development and code review through pull requests, as well as the adoption of unit testing with Jest and PHPUnit and UATs with Cucumber."
+    tags: ["quality", "tests"]
 
   - name: SugarCRM ↔ Watson Campaign Automation
     role: SugarCRM Consultant
     timeline: "2015 - 2021"
-    summary: Marketing automation integration through Scribe Online, plus SugarCRM version migrations and REST integrations.
-    tags: ["crm-erp", "integrations"]
+    summary: "I worked with marketing automation tools such as Watson Campaign Automation, integrating them with external systems (CRMs) through Scribe Online. In SugarCRM, I built custom developments and carried out upgrades to new versions of the tool."
+    tags: ["crm", "erp", "integrations"]
 
   - name: Openbravo ↔ SugarCRM integration module
     role: Openbravo ERP Consultant
     timeline: "2006 - 2015"
-    summary: Module synchronising Openbravo ERP with SugarCRM, alongside e-invoicing integration, verticals and custom modules for Openbravo 3.
-    tags: ["crm-erp", "integrations", "java"]
+    summary: "I developed an installable module for Openbravo ERP that synchronised data with SugarCRM. I also worked on the e-invoicing integration and built verticals for companies in a range of sectors, including custom modules for Openbravo 3."
+    tags: ["crm", "erp", "integrations", "java"]

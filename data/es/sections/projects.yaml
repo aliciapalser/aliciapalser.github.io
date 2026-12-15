@@ -14,55 +14,57 @@ buttons:
     filter: "integrations"
   - name: Calidad
     filter: "quality"
-  - name: CRM / ERP
-    filter: "crm-erp"
+  - name: CRM
+    filter: "crm"
+  - name: ERP
+    filter: "erp"
 
 # Ordenados del más reciente al más antiguo
 projects:
   - name: 99 Royale
     role: Desarrolladora Frontend y Backend
     timeline: "2021 - Actualidad"
-    summary: Juego de slot multijugador. Frontend construido con componentes reutilizables en JavaScript.
-    tags: ["games", "javascript"]
+    summary: Participé tanto en el desarrollo de la parte backend como en el frontend de algunos de los juegos de slot de 99 Royale, ambas partes realizadas en JavaScript. De este proyecto destaco la parte frontend en la que colaboré desarrollando componentes reutilizables en JavaScript en coordinación con otros roles del equipo como animadores, diseñadores o technical artists. 
+    tags: ["games", "javascript", "nodejs"]
 
   - name: Backends de juegos de slot
     role: Desarrolladora Backend
     timeline: "2021 - Actualidad"
-    summary: Backends en Node.js para juegos de slot e integraciones con APIs de plataformas de juego de terceros.
-    tags: ["games", "integrations", "nodejs"]
+    summary: He desarrollado backends en Node.js para alrededor de 10 juegos de slot. Además de las tareas de desarrollo y testing, estos proyectos incluyen tareas de simulación de resultados para validar los RTPs (return to player) del juego.
+    tags: ["games", "nodejs"]
 
   - name: Integración con APIs de terceros
     role: Desarrolladora Backend/Gestión de tareas
-    timeline: "2021 - Present"
-    summary: Desarrollo de APIs REST con Express y gestión de tareas en el equipo.
+    timeline: "2021 - Actualidad"
+    summary: "He desarrollado integraciones con alrededor de una docena de operadores para que pudieran lanzar nuestros juegos desde sus plataformas, creando y testeando APIs REST con Express. Además, me encargué de coordinar las integraciones: organizar y priorizar las tareas, hacer el seguimiento, informar del estado al cliente y realizar pruebas conjuntas con su equipo."
     tags: ["integrations", "nodejs"]
 
   - name: Integraciones omnicanal de Zendesk en AWS
     role: Desarrolladora Full Stack
     timeline: "2018 - 2021"
-    summary: APIs serverless en Node.js (API Gateway, SQS, Lambda) que conectan Zendesk con RingCentral, Mindsay, WhatsApp, Twilio (SMS) y APIs externas.
+    summary: "Trabajé en proyectos de integración de herramientas de atención al cliente (Zendesk) con servicios externos de telefonía y mensajería (RingCentral, Mindsay, WhatsApp, Twilio (SMS)) para registrar, y hacer seguimiento de incidencias. Estas integraciones se realizaron con APIs serverless en Node.js utilizando API Gateway, colas SQS y funciones Lambda"
     tags: ["integrations", "aws", "nodejs"]
 
   - name: Apps de Zendesk (ZAF)
     role: Desarrolladora Full Stack
     timeline: "2018 - 2021"
-    summary: Apps personalizadas de Zendesk con Zendesk App Framework y Bootstrap, e integraciones con sistemas CRM y ERP.
-    tags: ["integrations", "crm-erp", "javascript"]
+    summary: Apps personalizadas con Zendesk App Framework y Bootstrap que se integraban en el frontend de la herramienta de atención al cliente. Dichas apps extraían información de sistemas externos como CRMs y ERPs. Desarrollé estas apps para empresas de diversos sectores tales como automoción, agencias de viajes, o cadenas de alimentación.
+    tags: ["integrations", "crm", "erp", "javascript"]
 
   - name: QA
     role: QA Manager
     timeline: "2017 - 2021"
-    summary: Quality profiles en SonarCloud, revisión de pull requests, tests unitarios con Jest y PHPUnit, UATs con Cucumber y mentoring en clean code.
-    tags: ["quality"]
+    summary: "Formé parte del equipo de QA de la empresa realizando tareas de creación de quality profiles en SonarQube, promoví el desarrollo y revisión de código mediante pull requests, así como la incorporación de tests unitarios con Jest y PHPUnit, UATs con Cucumber."
+    tags: ["quality", "tests"]
 
   - name: SugarCRM ↔ Watson Campaign Automation
     role: Consultora SugarCRM
     timeline: "2015 - 2021"
-    summary: Integración de automatización de marketing mediante Scribe Online, además de migraciones de versión de SugarCRM e integraciones REST.
-    tags: ["crm-erp", "integrations"]
+    summary: "Trabajé con herramientas de automatización de marketing como Watson Campaing Automation, para su integración con sistemas externos (CRMs) mediante Scribe Online. Respecto a SugarCRM, realicé desarrollos a medida en este CRM además de migraciones a nuevas versiones de la herramienta."
+    tags: ["crm","erp", "integrations"]
 
   - name: Módulo de integración Openbravo ↔ SugarCRM
     role: Consultora Openbravo ERP
     timeline: "2006 - 2015"
-    summary: Módulo que sincroniza Openbravo ERP con SugarCRM, junto con la integración de factura electrónica, verticales y módulos personalizados para Openbravo 3.
-    tags: ["crm-erp", "integrations", "java"]
+    summary: "Desarrollé un módulo instalable en el ERP Openbravo que sincronizaba datos con SugarCRM. También trabajé en la integración de factura electrónica, desarrollé verticales para empresas de diversos sectores que incluían la creación de módulos personalizados para Openbravo 3."
+    tags: ["crm", "erp", "integrations", "java"]
